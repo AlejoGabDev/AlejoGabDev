@@ -13,9 +13,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # Hooray! 👋  
-I'm Todd Chavez
-
-> Alias-driven developer in progress.
+I'm Alejo Soriano
 
 ---
 
